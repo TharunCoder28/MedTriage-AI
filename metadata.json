@@ -1,0 +1,6 @@
+{
+  "name": "MedTriage AI",
+  "description": "Intelligent healthcare triage and clinical risk assessment decision-support platform powered by NLP symptom extraction, machine learning ensemble modeling, and SHAP explainability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
